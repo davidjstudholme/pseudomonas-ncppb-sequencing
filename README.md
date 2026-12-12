@@ -16,6 +16,17 @@ This project reconciles historical National Collection of Plant Pathogenic Bacte
 
 The figure describes the archived link table only, not sequencing coverage of the whole collection. The three inventories have different scopes. See [audit](ARCHIVE_AUDIT.md).
 
+## BioProject PRJNA1437286
+
+These two complete genomes are documented in the [central assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/PRJNA1437286-pseudomonas) under [PRJNA1437286](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437286). This cross-reference leaves the historical counts above unchanged.
+
+| NCPPB | Name in NCBI assembly record | BioSample | Complete genome |
+| --- | --- | --- | --- |
+| 3063 | *Phytopseudomonas flavescens* | [SAMN56502586](https://www.ncbi.nlm.nih.gov/biosample/SAMN56502586) | [GCA_062052472.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052472.1/) |
+| 3693 | *Pseudomonas ficuserectae* | [SAMN56502587](https://www.ncbi.nlm.nih.gov/biosample/SAMN56502587) | [GCA_062052470.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052470.1/) |
+
+[LPSN](https://lpsn.dsmz.de/species/phytopseudomonas-flavescens) lists *Pseudomonas flavescens* as the original name of *Phytopseudomonas flavescens*. NCPPB 3063 is the type strain. Both names refer to the same collection record here.
+
 ## Directory guide
 
 | Directory | Contents |
