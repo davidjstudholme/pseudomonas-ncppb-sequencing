@@ -46,3 +46,12 @@ The scientific rationale is to clarify the relationship between historical colle
 - [Separate NCPPB Xanthomonas reassessment](https://github.com/davidjstudholme/ncppb-xanthomonas)
 
 Registration alone does not demonstrate sequencing, and a missing assembly link is not evidence that an isolate has never been sequenced.
+
+## Exeter sequencing QC
+
+[Exeter project 12037](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/exeter-12037-12297) reports the following values for numeric labels matching these collection numbers. The links are provisional. The reports alone cannot tie a read set to a specific deposited assembly.
+
+| NCPPB number | Raw Illumina R1 (million) | Q30 bases after filtering (%) | Nanopore yield (Mb) | Read N50 (bp) |
+| --- | ---: | ---: | ---: | ---: |
+| 3063 | 12.7 | 97.5 | 3104 | 6904 |
+| 3693 | 8.8 | 97.8 | 2468 | 8114 |
