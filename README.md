@@ -55,3 +55,7 @@ Registration alone does not demonstrate sequencing, and a missing assembly link 
 | --- | ---: | ---: | ---: | ---: |
 | 3063 | 12.7 | 97.5 | 3104 | 6904 |
 | 3693 | 8.8 | 97.8 | 2468 | 8114 |
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
